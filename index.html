@@ -1,0 +1,1583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>The Posing Grimoire — for Amanda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0608;
+    --bg-2: #14090c;
+    --ink: #ece4d6;
+    --ink-dim: #a89e90;
+    --blood: #8b0a17;
+    --blood-bright: #b81324;
+    --ember: #d4af37;
+    --shadow: rgba(0,0,0,0.6);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background:
+      radial-gradient(ellipse at 20% 10%, rgba(139,10,23,0.18), transparent 40%),
+      radial-gradient(ellipse at 80% 90%, rgba(139,10,23,0.12), transparent 50%),
+      var(--bg);
+    color: var(--ink);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.65;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.5;
+  }
+  .wrap { position: relative; z-index: 2; max-width: 880px; margin: 0 auto; padding: 56px 28px 100px; }
+
+  /* Hero */
+  header.hero { text-align: center; padding: 32px 0 56px; border-bottom: 1px solid rgba(139,10,23,0.4); margin-bottom: 56px; }
+  .moon {
+    width: 72px; height: 72px; margin: 0 auto 12px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #f3e8c8, #b8a878 60%, #5a4d2c 100%);
+    box-shadow: 0 0 30px rgba(212,175,55,0.4), inset -8px -8px 16px rgba(0,0,0,0.5);
+  }
+  .ornament { color: var(--blood); font-size: 22px; letter-spacing: 0.4em; margin: 8px 0; }
+  h1.title {
+    font-family: 'Cinzel Decorative', serif;
+    font-weight: 900;
+    font-size: clamp(38px, 7vw, 64px);
+    color: var(--ink);
+    margin: 0;
+    letter-spacing: 0.04em;
+    text-shadow: 0 2px 24px rgba(139,10,23,0.5);
+    line-height: 1.1;
+  }
+  .subtitle {
+    font-family: 'IM Fell English', serif;
+    font-style: italic;
+    color: var(--ink-dim);
+    font-size: 20px;
+    margin-top: 18px;
+    letter-spacing: 0.02em;
+  }
+  .for-amanda {
+    color: var(--blood-bright);
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 14px;
+    letter-spacing: 0.5em;
+    margin-top: 30px;
+    text-transform: uppercase;
+  }
+
+  /* Sections */
+  section { margin: 0 0 64px; }
+  h2 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(26px, 4vw, 36px);
+    color: var(--ink);
+    border-bottom: 1px solid rgba(184,19,36,0.4);
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    letter-spacing: 0.03em;
+  }
+  h2 .num {
+    color: var(--blood-bright);
+    font-family: 'IM Fell English', serif;
+    font-style: italic;
+    font-weight: 400;
+    margin-right: 12px;
+    font-size: 0.7em;
+    vertical-align: middle;
+  }
+  h3 {
+    font-family: 'Cinzel Decorative', serif;
+    color: var(--ember);
+    font-size: 20px;
+    margin: 28px 0 8px;
+    letter-spacing: 0.02em;
+  }
+  p { margin: 0 0 14px; }
+  em.aside {
+    font-family: 'IM Fell English', serif;
+    color: var(--ink-dim);
+    font-style: italic;
+    display: block;
+    margin: 8px 0 18px;
+    padding-left: 18px;
+    border-left: 2px solid var(--blood);
+  }
+  .lede { font-size: 21px; color: var(--ink); }
+
+  /* The grimoire cards */
+  .card {
+    background: linear-gradient(180deg, rgba(20,9,12,0.85), rgba(10,6,8,0.95));
+    border: 1px solid rgba(139,10,23,0.5);
+    border-radius: 4px;
+    padding: 22px 24px;
+    margin: 16px 0;
+    box-shadow: 0 12px 30px var(--shadow), inset 0 0 60px rgba(139,10,23,0.05);
+    position: relative;
+  }
+  .card::before {
+    content: '';
+    position: absolute; top: -1px; left: -1px; right: -1px; height: 3px;
+    background: linear-gradient(90deg, transparent, var(--blood), transparent);
+  }
+  .card h3 { margin-top: 0; }
+  .card .label {
+    display: inline-block;
+    color: var(--blood-bright);
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    margin-bottom: 4px;
+  }
+
+  /* Step list */
+  ol.steps { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }
+  ol.steps li {
+    counter-increment: step;
+    position: relative;
+    padding: 8px 0 8px 48px;
+    border-bottom: 1px dashed rgba(168,158,144,0.15);
+  }
+  ol.steps li:last-child { border-bottom: none; }
+  ol.steps li::before {
+    content: counter(step, upper-roman);
+    position: absolute; left: 0; top: 8px;
+    color: var(--blood-bright);
+    font-family: 'Cinzel Decorative', serif;
+    font-weight: 700;
+    width: 36px; text-align: right;
+  }
+  ul.bare { list-style: none; padding: 0; margin: 12px 0; }
+  ul.bare li {
+    padding: 6px 0 6px 24px;
+    position: relative;
+  }
+  ul.bare li::before {
+    content: '✦';
+    color: var(--blood-bright);
+    position: absolute; left: 0; top: 6px;
+  }
+
+  /* Photo upload section */
+  .upload-zone {
+    border: 2px dashed rgba(184,19,36,0.45);
+    border-radius: 4px;
+    padding: 56px 20px;
+    text-align: center;
+    background: rgba(0,0,0,0.35);
+    transition: all 0.2s;
+    cursor: pointer;
+    margin: 20px 0;
+  }
+  .upload-zone:hover, .upload-zone.dragging {
+    border-color: var(--blood-bright);
+    background: rgba(184,19,36,0.1);
+  }
+  .upload-label {
+    display: flex; flex-direction: column; align-items: center;
+    gap: 8px; cursor: pointer;
+  }
+  .upload-icon {
+    font-size: 44px; color: var(--blood-bright);
+    line-height: 1;
+  }
+  .upload-text {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 16px; color: var(--ink);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  .upload-hint {
+    font-family: 'IM Fell English', serif;
+    font-style: italic;
+    color: var(--ink-dim);
+    font-size: 14px;
+  }
+  .privacy-note {
+    font-family: 'IM Fell English', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-dim);
+    text-align: center;
+    margin: 12px auto;
+    max-width: 520px;
+    border-top: 1px dotted rgba(168,158,144,0.3);
+    border-bottom: 1px dotted rgba(168,158,144,0.3);
+    padding: 8px 0;
+  }
+  #pg-preview, #pg-analysis-result, #pg-loading {
+    text-align: center; margin: 20px 0;
+  }
+  #pg-preview-img {
+    max-width: 320px; max-height: 480px;
+    border: 1px solid rgba(184,19,36,0.4);
+    border-radius: 3px;
+    box-shadow: 0 8px 20px var(--shadow);
+  }
+  .pg-btn {
+    display: inline-block;
+    background: rgba(184,19,36,0.15);
+    border: 1px solid var(--blood);
+    color: var(--ink);
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 12px 24px;
+    margin: 12px 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .pg-btn:hover { background: var(--blood); color: white; }
+  .pg-btn.secondary { background: transparent; border-color: rgba(168,158,144,0.4); color: var(--ink-dim); }
+  .pg-btn.secondary:hover { background: rgba(168,158,144,0.1); color: var(--ink); }
+  #pg-analysis-content {
+    background: linear-gradient(180deg, rgba(20,9,12,0.88), rgba(10,6,8,0.96));
+    border: 1px solid rgba(184,19,36,0.5);
+    border-radius: 4px;
+    padding: 28px 30px;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.65;
+    margin: 20px auto;
+    max-width: 640px;
+    box-shadow: 0 12px 30px var(--shadow);
+    position: relative;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  #pg-analysis-content::before {
+    content: '';
+    position: absolute; top: -1px; left: -1px; right: -1px; height: 3px;
+    background: linear-gradient(90deg, transparent, var(--blood), transparent);
+  }
+  #pg-analysis-content strong {
+    color: var(--ember);
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    display: inline-block;
+    margin-right: 4px;
+  }
+  #pg-analysis-content p { margin: 0 0 14px; }
+  #pg-analysis-content .verdict-line {
+    text-align: center;
+    font-family: 'Cinzel Decorative', serif;
+    color: var(--blood-bright);
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(184,19,36,0.3);
+  }
+  .pg-spinner {
+    width: 48px; height: 48px;
+    border: 3px solid rgba(184,19,36,0.2);
+    border-top-color: var(--blood-bright);
+    border-radius: 50%;
+    animation: pg-spin 1s linear infinite;
+    margin: 24px auto;
+  }
+  @keyframes pg-spin { to { transform: rotate(360deg); } }
+  .pg-loading-text {
+    font-family: 'IM Fell English', serif;
+    font-style: italic;
+    color: var(--ember);
+    font-size: 16px;
+  }
+
+  /* Plate images */
+  figure.plate {
+    margin: 22px auto;
+    text-align: center;
+    background: rgba(0,0,0,0.4);
+    border: 1px solid rgba(184,19,36,0.35);
+    border-radius: 4px;
+    padding: 12px;
+    max-width: 720px;
+    box-shadow: 0 12px 30px var(--shadow);
+  }
+  figure.plate img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 2px;
+  }
+  figure.plate figcaption {
+    font-family: 'IM Fell English', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-dim);
+    margin-top: 10px;
+    letter-spacing: 0.02em;
+  }
+  figure.plate.wide { max-width: 100%; }
+
+  /* Diagrams */
+  figure.diagram {
+    margin: 18px auto;
+    text-align: center;
+    background: rgba(0,0,0,0.35);
+    border: 1px solid rgba(184,19,36,0.3);
+    border-radius: 4px;
+    padding: 16px 12px 8px;
+    max-width: 460px;
+  }
+  figure.diagram svg {
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+    display: block;
+    margin: 0 auto;
+  }
+  figure.diagram figcaption {
+    font-family: 'IM Fell English', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-dim);
+    margin-top: 8px;
+    letter-spacing: 0.02em;
+  }
+  .diagram-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin: 18px 0;
+  }
+  .diagram-row figure.diagram { margin: 0; max-width: none; }
+
+  /* Diagram SVG element styles */
+  .fig-body { fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .fig-hair { fill: rgba(168,158,144,0.25); stroke: var(--ink-dim); stroke-width: 1.2; }
+  .fig-floor { stroke: var(--ink-dim); stroke-width: 1; stroke-dasharray: 3 4; opacity: 0.6; }
+  .fig-axis { stroke: var(--ember); stroke-width: 1; stroke-dasharray: 4 3; opacity: 0.7; fill: none; }
+  .fig-arrow { stroke: var(--blood-bright); stroke-width: 1.8; fill: none; marker-end: url(#arrowhead); }
+  .fig-weight { fill: var(--blood-bright); stroke: var(--blood-bright); }
+  .fig-label { font-family: 'Cinzel Decorative', serif; font-size: 9px; letter-spacing: 0.15em; fill: var(--ember); text-transform: uppercase; }
+  .fig-label-blood { fill: var(--blood-bright); }
+  .fig-label-dim { fill: var(--ink-dim); font-style: italic; font-family: 'IM Fell English', serif; font-size: 11px; letter-spacing: 0; text-transform: none; }
+  .fig-camera { fill: var(--ember); stroke: var(--ember); stroke-width: 1; }
+
+  /* Annotated photo cards */
+  .photo-study {
+    background: linear-gradient(180deg, rgba(20,9,12,0.85), rgba(10,6,8,0.95));
+    border: 1px solid rgba(139,10,23,0.45);
+    border-radius: 4px;
+    padding: 22px 24px;
+    margin: 22px 0;
+    box-shadow: 0 12px 30px var(--shadow);
+    position: relative;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+  .photo-study::before {
+    content: '';
+    position: absolute; top: -1px; left: -1px; right: -1px; height: 3px;
+    background: linear-gradient(90deg, transparent, var(--blood), transparent);
+  }
+  .photo-study img {
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+    border: 1px solid rgba(184,19,36,0.4);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    display: block;
+  }
+  .photo-study .verdict {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 2px;
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+  .verdict.win { background: rgba(80,120,55,0.3); color: #b6dc8e; border-left: 2px solid #6fa844; }
+  .verdict.mid { background: rgba(140,90,30,0.25); color: #d4af6f; border-left: 2px solid #9c7530; }
+  .verdict.fix { background: rgba(140,30,40,0.25); color: #d96275; border-left: 2px solid var(--blood); }
+  .photo-study h3 { color: var(--ember); margin-top: 0; font-size: 19px; }
+  .photo-study .working, .photo-study .try {
+    margin: 10px 0;
+    padding: 10px 14px;
+    border-radius: 3px;
+  }
+  .photo-study .working { background: rgba(80,120,55,0.12); border-left: 3px solid #6fa844; }
+  .photo-study .try { background: rgba(140,30,40,0.12); border-left: 3px solid var(--blood); }
+  .photo-study .small-label {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: var(--ink-dim);
+    margin-bottom: 4px;
+    text-transform: uppercase;
+  }
+  .photo-study .working .small-label { color: #9ec97a; }
+  .photo-study .try .small-label { color: #d96275; }
+  @media (max-width: 720px) {
+    .photo-study { grid-template-columns: 1fr; }
+    .photo-study img { max-width: 320px; margin: 0 auto; }
+  }
+
+  /* Don't / Do columns */
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 14px 0;
+  }
+  @media (max-width: 600px) { .compare { grid-template-columns: 1fr; } }
+  .compare > div {
+    padding: 14px 16px;
+    border-radius: 4px;
+  }
+  .compare .dont { background: rgba(80,10,15,0.25); border-left: 3px solid var(--blood); }
+  .compare .do   { background: rgba(50,80,40,0.18); border-left: 3px solid #5a8a3e; }
+  .compare .label-row {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+  .compare .dont .label-row { color: #d96275; }
+  .compare .do   .label-row { color: #9ec97a; }
+
+  /* Cheat card */
+  .cheat {
+    background: linear-gradient(135deg, #18090c, #0a0608);
+    border: 2px double var(--blood);
+    padding: 28px 30px;
+    border-radius: 4px;
+    margin: 24px 0;
+  }
+  .cheat h3 { color: var(--ember); margin-top: 0; text-align: center; }
+  .cheat ol { padding-left: 22px; }
+  .cheat li { margin: 8px 0; }
+  .cheat .footer-note {
+    text-align: center;
+    margin-top: 16px;
+    color: var(--ink-dim);
+    font-style: italic;
+    font-family: 'IM Fell English', serif;
+  }
+
+  /* Pull quote */
+  blockquote.spell {
+    margin: 24px 0;
+    padding: 18px 24px;
+    border-left: 3px solid var(--ember);
+    font-family: 'IM Fell English', serif;
+    font-style: italic;
+    color: var(--ember);
+    font-size: 20px;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    margin-top: 80px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(139,10,23,0.3);
+    color: var(--ink-dim);
+    font-family: 'IM Fell English', serif;
+    font-style: italic;
+    font-size: 14px;
+  }
+  footer .signoff { color: var(--blood-bright); font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; margin-top: 8px; }
+
+  /* TOC */
+  nav.toc {
+    background: rgba(20,9,12,0.6);
+    border: 1px solid rgba(139,10,23,0.3);
+    padding: 18px 22px;
+    margin-bottom: 48px;
+    border-radius: 3px;
+  }
+  nav.toc .toc-label {
+    font-family: 'Cinzel Decorative', serif;
+    color: var(--blood-bright);
+    font-size: 12px;
+    letter-spacing: 0.4em;
+    margin-bottom: 10px;
+  }
+  nav.toc ol { padding-left: 22px; margin: 0; color: var(--ink-dim); }
+  nav.toc ol li { padding: 3px 0; }
+  nav.toc a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted rgba(184,19,36,0.5); }
+  nav.toc a:hover { color: var(--blood-bright); }
+
+  /* small */
+  @media (max-width: 600px) {
+    body { font-size: 17px; }
+    .wrap { padding: 32px 18px 80px; }
+    .card { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="moon" aria-hidden="true"></div>
+    <div class="ornament">✦ ❦ ✦</div>
+    <h1 class="title">The Posing<br>Grimoire</h1>
+    <div class="subtitle">A field manual of stances, glances &amp; small dark magic<br>for the photogenically uncertain</div>
+    <div class="for-amanda">— Compiled for Amanda —</div>
+  </header>
+
+  <section>
+    <p class="lede">You said the photos come out great when someone tells you what to do. So this little book is the someone. Read it once, then keep it in your back pocket — it's your cheat sheet for the next time a camera comes out.</p>
+    <p>You already have the hard part: 5'10", a long frame, and a lot of hair. That's not a "tall girl problem" to fix. That's literally the body type fashion editors hire for. Everything in here is built to use what you already have, not hide it.</p>
+    <blockquote class="spell">There is no such thing as an unphotogenic woman — only a woman who hasn't been told where to put her hands.</blockquote>
+  </section>
+
+  <nav class="toc">
+    <div class="toc-label">⌁ The Chapters ⌁</div>
+    <ol>
+      <li><a href="#assets">Your Three Unfair Advantages</a></li>
+      <li><a href="#stances">The Five Core Stances</a></li>
+      <li><a href="#hands">What To Do With Your Hands</a></li>
+      <li><a href="#triangles">The Triangle Rule</a></li>
+      <li><a href="#face">The Face Game (chin, eyes, jaw)</a></li>
+      <li><a href="#angles">Camera Angle Cheat Sheet</a></li>
+      <li><a href="#witchy">The Witchy Mood Shot</a></li>
+      <li><a href="#mistakes">The Five Mistakes Tall Girls Make</a></li>
+      <li><a href="#cheatcard">The 30-Second Cheat Card</a></li>
+      <li><a href="#analyze">Try a Photo</a></li>
+    </ol>
+  </nav>
+
+  <section id="assets">
+    <h2><span class="num">I.</span>Your Three Unfair Advantages</h2>
+    <p>Before you learn a single stance — get this in your head. These are not "things you have to work around." These are your three best photographic tools:</p>
+
+    <div class="card">
+      <div class="label">Advantage I</div>
+      <h3>The Long Frame</h3>
+      <p>5'10" of vertical line is what a camera sensor loves. Length reads as elegance, length reads as authority, length reads as <em>model</em>. Your job is never to compress it. Never crouch to "look smaller." Never round your shoulders. Stand tall, weight on the back foot, and let the lens do its work.</p>
+    </div>
+
+    <div class="card">
+      <div class="label">Advantage II</div>
+      <h3>The Hair</h3>
+      <p>Long hair is a free prop, a free frame, and a free lighting tool — most women would pay for what's already growing out of your head. It's something to do with your hand. It's something to sweep across your collarbone. It's a curtain to peek through. We are going to use it relentlessly.</p>
+    </div>
+
+    <div class="card">
+      <div class="label">Advantage III</div>
+      <h3>The Thin Frame</h3>
+      <p>Thin + tall = clothing hangs the way designers intended, jackets drape, jewelry has room to breathe. The angles you'll learn below (the contrapposto, the over-the-shoulder, the leaned-against-wall) all rely on having a long line to bend. You have the line. We just need to bend it on purpose instead of by accident.</p>
+    </div>
+  </section>
+
+  <section id="stances">
+    <h2><span class="num">II.</span>The Five Core Stances</h2>
+    <p>Memorize these five. Ninety percent of every photo you'll ever stand for is one of them. When the phone comes out and your brain goes blank, just pick a number from one to five.</p>
+
+    <div class="card">
+      <div class="label">Stance One</div>
+      <h3>The Contrapposto (your default)</h3>
+      <em class="aside">If you only learn one thing in this book, learn this. Da Vinci painted with it. Models live in it.</em>
+
+      <figure class="plate">
+        <img src="images/pose-contrapposto.png" alt="Fig. VII Nocturna — contrapposto plate by H. Moreau (1892)">
+        <figcaption>Fig. VII <em>Nocturna</em> · Plate 13 — <em>Passion &amp; Shadows</em>. Body turned ~40° from camera (within the 30-45° range). Weight on back foot, hip leading, hand in hair, opposite hand on hip with elbow pushed back. The S-curve through the spine is the whole point.</figcaption>
+      </figure>
+
+
+      <ol class="steps">
+        <li>Turn your body 30–45° away from the camera. Never face it square — squareness flattens you.</li>
+        <li>Put all your weight on the back foot. The front foot is just resting, toe pointed slightly out.</li>
+        <li>The hip over your back foot will pop out naturally. <em>Let it.</em> That's the whole point.</li>
+        <li>Now turn your face — only your face — back toward the camera. Chin slightly down, then back toward your front shoulder.</li>
+        <li>One hand finds something to do (hair, hip, jacket lapel, anything from the next chapter).</li>
+      </ol>
+      <p>This single pose is going to do enormous heavy lifting for you. It elongates the leg, it gives you a waistline, it makes your shoulders look smaller without actually being smaller, and it stops the "deer in headlights" stare because your face is angled, not pointed.</p>
+    </div>
+
+    <div class="card">
+      <div class="label">Stance Two</div>
+      <h3>The Lean</h3>
+      <em class="aside">The cure for the "I don't know what to do with my body" problem: give it something to lean on.</em>
+
+      <figure class="plate">
+        <img src="images/pose-lean.png" alt="Plate 14 Walls &amp; Whispers — DON'T/DO comparison by H. Moreau (1892)">
+        <figcaption>Plate 14 — <em>Walls &amp; Whispers</em>. Left: full back on wall, hips squared, hands at sides → "school photo." Right: only the shoulder blade touches the wall, hips angle out, ankles cross, free hand finds a job, head looks back over the wall-side shoulder.</figcaption>
+      </figure>
+
+      <div hidden>__LEGACY_LEAN_SVG_BELOW__
+        <svg viewBox="0 0 240 410" xmlns="http://www.w3.org/2000/svg">
+            <line x1="20" y1="375" x2="220" y2="375" class="fig-floor"/>
+            <text x="120" y="20" text-anchor="middle" class="fig-label fig-label-blood">FULL BACK ON WALL</text>
+            <!-- WALL -->
+            <rect x="35" y="32" width="22" height="343" fill="rgba(168,158,144,0.18)" stroke="#a89e90" stroke-width="1.4"/>
+            <text x="46" y="395" text-anchor="middle" class="fig-label fig-label-dim">wall</text>
+            <!-- hair down both sides flat -->
+            <path d="M 95 60 Q 70 90 65 160 Q 65 220 75 250" stroke="#a89e90" stroke-width="9" opacity="0.45" fill="none" stroke-linecap="round"/>
+            <path d="M 145 60 Q 168 88 172 158 Q 172 218 162 250" stroke="#a89e90" stroke-width="9" opacity="0.45" fill="none" stroke-linecap="round"/>
+            <!-- HEAD square, against wall -->
+            <ellipse cx="120" cy="65" rx="22" ry="27" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <ellipse cx="112" cy="63" rx="2.5" ry="2" fill="var(--ink)"/>
+            <ellipse cx="128" cy="63" rx="2.5" ry="2" fill="var(--ink)"/>
+            <line x1="115" y1="79" x2="125" y2="79" class="fig-body" stroke-width="1.5"/>
+            <!-- neck -->
+            <path d="M 112 92 L 110 110 L 130 110 L 128 92 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2"/>
+            <!-- TORSO flat against wall -->
+            <path d="M 78 115 Q 72 155 80 205 L 160 205 Q 168 155 162 115 Q 145 110 130 110 L 110 110 Q 95 110 78 115 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- entire back contact line on wall (red dashed) -->
+            <line x1="57" y1="115" x2="57" y2="245" stroke="#b81324" stroke-width="3" stroke-dasharray="3 3" opacity="0.7"/>
+            <!-- HIPS pressed to wall -->
+            <path d="M 78 205 Q 75 235 90 250 L 150 250 Q 165 235 162 205 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- ARMS dangling -->
+            <path d="M 78 120 Q 60 155 60 200 Q 60 235 70 250 L 82 250 Q 90 235 88 200 Q 88 155 82 120 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <path d="M 162 120 Q 180 155 180 200 Q 180 235 170 250 L 158 250 Q 150 235 152 200 Q 152 155 158 120 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- LEGS straight down side by side -->
+            <path d="M 92 250 Q 90 305 95 365 L 117 365 Q 116 305 116 250 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <path d="M 124 250 Q 124 305 123 365 L 148 365 Q 150 305 148 250 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- FEET parallel -->
+            <ellipse cx="106" cy="375" rx="14" ry="4" fill="rgba(80,80,80,0.6)" stroke="var(--ink)" stroke-width="1.5"/>
+            <ellipse cx="135" cy="375" rx="14" ry="4" fill="rgba(80,80,80,0.6)" stroke="var(--ink)" stroke-width="1.5"/>
+            <!-- annotations -->
+            <path d="M 215 175 L 162 175" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.6" marker-end="url(#arrL1)"/>
+            <text x="219" y="173" class="fig-label fig-label-blood">flat on wall</text>
+            <text x="120" y="402" text-anchor="middle" class="fig-label fig-label-dim">— mugshot pose —</text>
+          </svg>
+          <figcaption>Full back against the wall, hips squared, feet planted, hands at sides. Reads as "I'm posing for a school photo."</figcaption>
+        </figure>
+
+        <figure class="diagram">
+          <div style="font-family: 'Cinzel Decorative', serif; color: #9ec97a; font-size: 11px; letter-spacing: 0.3em; margin-bottom: 6px; text-align: center;">✓ DO</div>
+          <svg viewBox="0 0 260 410" xmlns="http://www.w3.org/2000/svg">
+            <defs><marker id="arrL2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b81324"/></marker></defs>
+            <line x1="20" y1="375" x2="240" y2="375" class="fig-floor"/>
+            <text x="130" y="20" text-anchor="middle" class="fig-label fig-label-blood">★ ONE SHOULDER ON WALL</text>
+            <!-- WALL -->
+            <rect x="22" y="32" width="22" height="343" fill="rgba(168,158,144,0.18)" stroke="#a89e90" stroke-width="1.4"/>
+            <text x="33" y="395" text-anchor="middle" class="fig-label fig-label-dim">wall</text>
+            <!-- HAIR forward -->
+            <path d="M 110 75 Q 80 105 75 165 Q 75 220 90 260 Q 102 275 115 268 L 130 252 Q 130 210 130 168 Q 130 115 122 73 Q 116 67 110 75 Z" fill="rgba(50,40,42,0.85)" stroke="rgba(168,158,144,0.5)" stroke-width="1.2"/>
+            <!-- HEAD turned back over near shoulder -->
+            <ellipse cx="135" cy="68" rx="20" ry="26" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.4" transform="rotate(-12 135 68)"/>
+            <ellipse cx="125" cy="64" rx="2.5" ry="2" fill="var(--ink)"/>
+            <ellipse cx="142" cy="62" rx="2.5" ry="2" fill="var(--ink)"/>
+            <path d="M 128 80 Q 135 84 142 78" class="fig-body" fill="none" stroke-width="1.5"/>
+            <!-- neck -->
+            <path d="M 130 92 L 124 110 L 142 109 L 145 92 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2"/>
+            <!-- TORSO ANGLED — shoulders rotated, near shoulder touching wall, far shoulder forward -->
+            <path d="M 50 120 Q 55 165 80 210 L 175 200 Q 185 155 175 115 Q 158 110 142 110 L 124 110 Q 90 112 50 120 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- SHOULDER BLADE CONTACT POINT (red dot on wall) -->
+            <circle cx="48" cy="125" r="7" fill="#b81324" stroke="#b81324" stroke-width="2"/>
+            <text x="48" y="129" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">★</text>
+            <!-- HIPS away from wall -->
+            <path d="M 80 200 Q 80 235 110 250 L 175 240 Q 188 218 175 200 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- ARM 1 (near wall side, viewer-left): down to hip, thumb in pocket -->
+            <path d="M 50 125 Q 45 175 60 220 L 78 222 Q 88 180 80 130 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.4"/>
+            <ellipse cx="68" cy="225" rx="9" ry="7" fill="rgba(184,19,36,0.6)" stroke="rgba(184,19,36,1)" stroke-width="1.5"/>
+            <!-- ARM 2 (far): up to hair / brushing -->
+            <path d="M 175 117 Q 195 130 195 165 Q 192 185 170 175 L 160 165 Q 165 148 165 132 Q 168 118 175 117 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.4"/>
+            <ellipse cx="170" cy="175" rx="11" ry="9" fill="rgba(184,19,36,0.6)" stroke="rgba(184,19,36,1)" stroke-width="1.5"/>
+            <!-- LEGS — crossed at ankles. Far leg comes across. Near leg goes straight down behind. -->
+            <path d="M 100 248 Q 130 305 168 350 L 195 350 Q 168 305 145 248 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.4"/>
+            <path d="M 145 240 Q 158 295 168 360 L 192 360 Q 188 295 175 240 Z" fill="rgba(220,200,180,0.45)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- crossed feet -->
+            <ellipse cx="155" cy="368" rx="16" ry="4" fill="rgba(80,80,80,0.5)" stroke="var(--ink)" stroke-width="1.5"/>
+            <ellipse cx="183" cy="370" rx="14" ry="4" fill="rgba(80,80,80,0.5)" stroke="var(--ink)" stroke-width="1.5"/>
+            <!-- ANNOTATIONS -->
+            <path d="M 80 125 L 56 125" stroke="#b81324" stroke-width="2" stroke-dasharray="3 3" opacity="0.85" marker-end="url(#arrL2)"/>
+            <text x="86" y="123" class="fig-label fig-label-blood">★ blade on wall</text>
+            <path d="M 235 70 L 158 70" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.7" marker-end="url(#arrL2)"/>
+            <text x="239" y="68" class="fig-label fig-label-blood">look over shoulder</text>
+            <path d="M 235 175 L 184 175" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.7" marker-end="url(#arrL2)"/>
+            <text x="239" y="173" class="fig-label fig-label-blood">free hand busy</text>
+            <path d="M 235 220 L 188 220" stroke="#b81324" stroke-width="2" stroke-dasharray="3 3" opacity="0.85" marker-end="url(#arrL2)"/>
+            <text x="239" y="218" class="fig-label fig-label-blood">hips OUT from wall</text>
+            <path d="M 235 370 L 200 370" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.7" marker-end="url(#arrL2)"/>
+            <text x="239" y="368" class="fig-label fig-label-blood">ankles crossed</text>
+            <text x="130" y="402" text-anchor="middle" class="fig-label fig-label-dim">— body forms a slight diagonal —</text>
+          </svg>
+          <figcaption>Only the near shoulder blade touches the wall (red dot). Hips angle away from the wall. Ankles cross. Free hand finds a job. Head turns back over the wall-side shoulder.</figcaption>
+        </figure>
+      </div>
+
+      <ol class="steps">
+        <li>Find a wall, a doorway, a bar, a tree, a bookshelf. Any vertical surface.</li>
+        <li>Lean on it with your <em>shoulder blade</em>, not your full back. Just one shoulder.</li>
+        <li>Cross the ankle of your far foot in front of your near foot. (Yes — cross them. This is the move.)</li>
+        <li>Free hand: in your hair, holding a drink, in a pocket with the thumb out.</li>
+        <li>Look at the camera over your near shoulder, or down and away for a moodier read.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <div class="label">Stance Three</div>
+      <h3>The Walk-Toward</h3>
+
+      <figure class="plate wide">
+        <img src="images/pose-walk.png" alt="Plate 15 Motion &amp; Presence — full Walk-Toward chapter by H. Moreau (1892)">
+        <figcaption>Plate 15 — <em>Motion &amp; Presence</em>. One plate, one chapter. The intro, the DO/DON'T, the camera position, AND the four numbered steps — all in a single illustrated page. (When in doubt, just walk.)</figcaption>
+      </figure>
+
+      <div hidden>__LEGACY_WALK_SVG_BELOW__
+        <svg viewBox="0 0 200 320" xmlns="http://www.w3.org/2000/svg">
+            <line x1="15" y1="295" x2="185" y2="295" class="fig-floor"/>
+            <text x="100" y="20" text-anchor="middle" class="fig-label fig-label-blood">FROZEN STILL</text>
+            <!-- hair behind -->
+            <path d="M 78 50 Q 56 75 52 130 Q 52 185 62 215" stroke="#a89e90" stroke-width="8" opacity="0.45" fill="none" stroke-linecap="round"/>
+            <path d="M 122 50 Q 144 75 148 130 Q 148 185 138 215" stroke="#a89e90" stroke-width="8" opacity="0.45" fill="none" stroke-linecap="round"/>
+            <ellipse cx="100" cy="55" rx="20" ry="25" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <ellipse cx="92" cy="53" rx="2.5" ry="2" fill="var(--ink)"/>
+            <ellipse cx="108" cy="53" rx="2.5" ry="2" fill="var(--ink)"/>
+            <line x1="95" y1="68" x2="105" y2="68" class="fig-body" stroke-width="1.5"/>
+            <path d="M 92 80 L 90 96 L 110 96 L 108 80 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2"/>
+            <path d="M 65 100 Q 60 135 65 175 L 135 175 Q 140 135 135 100 Q 122 96 110 96 L 90 96 Q 78 96 65 100 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <path d="M 65 175 Q 62 200 75 215 L 125 215 Q 138 200 135 175 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- arms dangling -->
+            <path d="M 65 105 Q 50 135 50 170 Q 50 198 58 215 L 70 215 Q 76 198 74 170 Q 74 135 70 105 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <path d="M 135 105 Q 150 135 150 170 Q 150 198 142 215 L 130 215 Q 124 198 126 170 Q 126 135 130 105 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- legs parallel -->
+            <path d="M 78 215 Q 76 255 80 290 L 96 290 Q 95 255 96 215 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <path d="M 104 215 Q 104 255 103 290 L 122 290 Q 124 255 122 215 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <ellipse cx="88" cy="297" rx="13" ry="4" fill="rgba(80,80,80,0.6)" stroke="var(--ink)" stroke-width="1.5"/>
+            <ellipse cx="113" cy="297" rx="13" ry="4" fill="rgba(80,80,80,0.6)" stroke="var(--ink)" stroke-width="1.5"/>
+            <text x="100" y="313" text-anchor="middle" class="fig-label fig-label-dim">— deer in headlights —</text>
+          </svg>
+          <figcaption>Stand still in front of the camera. Face freezes, body locks up.</figcaption>
+        </figure>
+
+        <figure class="diagram">
+          <div style="font-family: 'Cinzel Decorative', serif; color: #9ec97a; font-size: 11px; letter-spacing: 0.3em; margin-bottom: 6px; text-align: center;">✓ DO — WALK TOWARD CAMERA</div>
+          <svg viewBox="0 0 540 320" xmlns="http://www.w3.org/2000/svg">
+            <defs><marker id="arrW2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b81324"/></marker></defs>
+            <line x1="20" y1="290" x2="520" y2="290" class="fig-floor"/>
+            <line x1="55" y1="20" x2="450" y2="20" class="fig-axis" stroke="#b81324" marker-end="url(#arrW2)"/>
+            <text x="250" y="14" text-anchor="middle" class="fig-label fig-label-blood">walk toward camera — fire 4-5 shots</text>
+
+            <!-- FRAME 1 (far) -->
+            <g transform="translate(80 290)">
+              <path d="M -10 -130 Q -18 -110 -22 -85 Q -22 -65 -16 -50 L -8 -45 Q -8 -85 -8 -110 Q -10 -125 -10 -130 Z" fill="rgba(50,40,42,0.85)" stroke="rgba(168,158,144,0.4)" stroke-width="0.8"/>
+              <ellipse cx="0" cy="-138" rx="11" ry="14" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="1.8"/>
+              <ellipse cx="-3" cy="-138" rx="1.5" ry="1.3" fill="var(--ink)"/>
+              <ellipse cx="4" cy="-138" rx="1.5" ry="1.3" fill="var(--ink)"/>
+              <path d="M -5 -125 L -5 -118 L 6 -118 L 5 -125 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="1.5"/>
+              <path d="M -16 -118 Q -18 -90 -10 -65 L 14 -68 Q 16 -90 14 -118 Q 5 -120 -8 -120 Q -14 -120 -16 -118 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="1.8"/>
+              <!-- arm forward (right swinging forward) -->
+              <path d="M 14 -115 Q 22 -100 18 -78 L 11 -76 Q 8 -98 8 -115 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="1.6"/>
+              <!-- arm back -->
+              <path d="M -16 -115 Q -25 -100 -22 -78 L -15 -76 Q -10 -98 -10 -115 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="1.6"/>
+              <!-- hips -->
+              <path d="M -10 -68 Q -12 -50 -2 -42 L 14 -45 Q 18 -55 14 -68 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="1.8"/>
+              <!-- LEG forward (right) - swinging ahead -->
+              <path d="M 6 -42 Q 12 -25 16 0 L 24 0 Q 22 -22 16 -42 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="1.8"/>
+              <!-- LEG back (left) - planted -->
+              <path d="M -6 -42 Q -10 -22 -10 0 L -20 0 Q -18 -25 -12 -42 Z" fill="rgba(220,200,180,0.45)" stroke="var(--ink)" stroke-width="1.8"/>
+              <text x="0" y="20" text-anchor="middle" class="fig-label fig-label-dim">frame 1</text>
+            </g>
+
+            <!-- FRAME 2 (medium) - KEEPER -->
+            <g transform="translate(245 290)">
+              <ellipse cx="0" cy="-115" rx="60" ry="115" fill="rgba(184,19,36,0.05)" stroke="rgba(184,19,36,0.4)" stroke-width="1.2" stroke-dasharray="3 3"/>
+              <path d="M -14 -180 Q -24 -150 -28 -110 Q -28 -85 -22 -65 L -10 -60 Q -10 -110 -10 -150 Q -12 -170 -14 -180 Z" fill="rgba(50,40,42,0.85)" stroke="rgba(168,158,144,0.5)" stroke-width="1"/>
+              <ellipse cx="0" cy="-188" rx="14" ry="18" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2"/>
+              <ellipse cx="-4" cy="-188" rx="2" ry="1.7" fill="var(--ink)"/>
+              <ellipse cx="5" cy="-188" rx="2" ry="1.7" fill="var(--ink)"/>
+              <path d="M -7 -174 L -7 -165 L 8 -165 L 7 -174 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="1.6"/>
+              <path d="M -22 -165 Q -25 -125 -14 -88 L 18 -90 Q 22 -125 18 -165 Q 8 -167 -10 -167 Q -18 -167 -22 -165 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2"/>
+              <!-- arm forward swinging - ahead -->
+              <path d="M 18 -160 Q 32 -135 28 -100 L 18 -98 Q 12 -130 10 -160 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="1.8"/>
+              <!-- arm back swinging -->
+              <path d="M -22 -160 Q -36 -135 -32 -100 L -22 -98 Q -16 -130 -14 -160 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="1.8"/>
+              <!-- hips -->
+              <path d="M -14 -88 Q -18 -65 -2 -55 L 18 -58 Q 24 -70 18 -88 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2"/>
+              <!-- LEG forward big stride -->
+              <path d="M 8 -55 Q 18 -28 26 0 L 38 0 Q 32 -25 22 -55 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2"/>
+              <!-- LEG back planted, just leaving ground -->
+              <path d="M -10 -55 Q -16 -28 -18 0 L -30 0 Q -26 -28 -18 -55 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2"/>
+              <text x="0" y="20" text-anchor="middle" class="fig-label fig-label-blood" style="font-size: 11px;">★ FRAME 2 — KEEPER</text>
+            </g>
+
+            <!-- FRAME 3 (near, biggest) -->
+            <g transform="translate(440 290)">
+              <path d="M -18 -210 Q -30 -175 -34 -130 Q -34 -100 -28 -78 L -12 -75 Q -12 -130 -12 -175 Q -16 -200 -18 -210 Z" fill="rgba(50,40,42,0.85)" stroke="rgba(168,158,144,0.5)" stroke-width="1"/>
+              <ellipse cx="0" cy="-218" rx="17" ry="21" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.2"/>
+              <ellipse cx="-5" cy="-218" rx="2.2" ry="2" fill="var(--ink)"/>
+              <ellipse cx="6" cy="-218" rx="2.2" ry="2" fill="var(--ink)"/>
+              <path d="M -8 -200 L -8 -190 L 10 -190 L 9 -200 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="1.8"/>
+              <path d="M -28 -190 Q -32 -145 -18 -100 L 22 -102 Q 26 -145 22 -190 Q 8 -192 -12 -192 Q -22 -192 -28 -190 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.2"/>
+              <!-- arm forward -->
+              <path d="M 22 -185 Q 38 -155 32 -118 L 22 -116 Q 14 -150 12 -185 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2"/>
+              <!-- arm back -->
+              <path d="M -28 -185 Q -42 -155 -38 -118 L -28 -116 Q -22 -150 -18 -185 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2"/>
+              <!-- hips -->
+              <path d="M -18 -100 Q -22 -75 -2 -65 L 22 -68 Q 28 -82 22 -100 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.2"/>
+              <!-- LEG forward big stride -->
+              <path d="M 10 -65 Q 22 -32 32 0 L 46 0 Q 38 -28 26 -65 Z" fill="rgba(220,200,180,0.5)" stroke="var(--ink)" stroke-width="2.2"/>
+              <!-- LEG back -->
+              <path d="M -12 -65 Q -20 -32 -22 0 L -36 0 Q -32 -32 -22 -65 Z" fill="rgba(220,200,180,0.45)" stroke="var(--ink)" stroke-width="2.2"/>
+              <text x="0" y="20" text-anchor="middle" class="fig-label fig-label-dim">frame 3</text>
+            </g>
+
+            <!-- camera -->
+            <g transform="translate(505 240)">
+              <rect x="-14" y="-9" width="28" height="20" rx="2" class="fig-camera"/>
+              <circle cx="0" cy="1" r="6" fill="var(--bg)" stroke="var(--ember)" stroke-width="1.2"/>
+              <line x1="-14" y1="-9" x2="-22" y2="-15" class="fig-axis" stroke="var(--ember)"/>
+              <line x1="-14" y1="11" x2="-22" y2="17" class="fig-axis" stroke="var(--ember)"/>
+              <text x="0" y="-16" text-anchor="middle" class="fig-label fig-label-dim">camera</text>
+            </g>
+          </svg>
+          <figcaption>Mid-stride beats standing still. Photographer fires 4-5 shots while you walk normally — the middle frames (legs in motion, body in transition) are the keepers.</figcaption>
+        </figure>
+      </div>
+
+    </div>
+
+    <div class="card">
+      <div class="label">Stance Four</div>
+      <h3>The Sit-and-Drape</h3>
+
+      <figure class="plate wide">
+        <img src="images/pose-sit.png" alt="Plate 16 Languor — full Sit-and-Drape chapter by H. Moreau (1892)">
+        <figcaption>Plate 16 — <em>Languor</em>. The full chapter on a single page: intro, DO/DON'T, and the five numbered steps.</figcaption>
+      </figure>
+
+      <div hidden>__LEGACY_SIT_SVG_BELOW__
+        <svg viewBox="0 0 280 340" xmlns="http://www.w3.org/2000/svg">
+            <line x1="20" y1="305" x2="260" y2="305" class="fig-floor"/>
+            <text x="140" y="20" text-anchor="middle" class="fig-label fig-label-blood">SUNK INTO THE BACK</text>
+            <!-- couch/seat -->
+            <rect x="60" y="190" width="200" height="60" fill="rgba(168,158,144,0.12)" stroke="#a89e90" stroke-width="1.4" rx="3"/>
+            <rect x="60" y="80" width="20" height="170" fill="rgba(168,158,144,0.2)" stroke="#a89e90" stroke-width="1.4" rx="3"/>
+            <text x="160" y="265" text-anchor="middle" class="fig-label fig-label-dim">couch back</text>
+            <!-- hair down sides -->
+            <path d="M 110 80 Q 92 105 90 150 Q 92 185 100 200" stroke="#a89e90" stroke-width="7" opacity="0.5" fill="none" stroke-linecap="round"/>
+            <path d="M 145 80 Q 158 100 160 140 Q 158 175 150 195" stroke="#a89e90" stroke-width="6" opacity="0.4" fill="none" stroke-linecap="round"/>
+            <!-- HEAD slumped forward -->
+            <ellipse cx="128" cy="88" rx="18" ry="22" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <ellipse cx="120" cy="86" rx="2.2" ry="1.8" fill="var(--ink)"/>
+            <ellipse cx="135" cy="86" rx="2.2" ry="1.8" fill="var(--ink)"/>
+            <line x1="123" y1="100" x2="133" y2="100" class="fig-body" stroke-width="1.5"/>
+            <!-- short slumped neck -->
+            <path d="M 122 110 L 122 120 L 138 120 L 136 110 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2"/>
+            <!-- TORSO leaning back into couch (rounded shoulders) -->
+            <path d="M 95 125 Q 88 165 100 215 L 175 220 Q 195 175 188 125 Q 165 120 138 120 L 122 120 Q 105 120 95 125 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- ARMS pinned to sides on couch -->
+            <path d="M 95 130 Q 80 165 80 200 L 105 215 Q 110 180 110 130 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <path d="M 188 130 Q 205 165 200 200 L 178 215 Q 173 180 175 130 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- LEGS straight ahead, parallel, both on floor -->
+            <path d="M 110 220 Q 122 260 138 305 L 158 305 Q 142 260 130 220 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <path d="M 142 220 Q 158 260 178 305 L 200 305 Q 184 260 168 220 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <ellipse cx="148" cy="312" rx="14" ry="4" fill="rgba(80,80,80,0.6)" stroke="var(--ink)" stroke-width="1.5"/>
+            <ellipse cx="190" cy="312" rx="14" ry="4" fill="rgba(80,80,80,0.6)" stroke="var(--ink)" stroke-width="1.5"/>
+            <!-- annotations -->
+            <path d="M 250 165 L 200 165" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.6" marker-end="url(#arrS1)"/>
+            <text x="254" y="163" class="fig-label fig-label-blood">slumped back</text>
+            <path d="M 250 270 L 200 270" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.6" marker-end="url(#arrS1)"/>
+            <text x="254" y="268" class="fig-label fig-label-blood">legs parallel</text>
+            <text x="140" y="332" text-anchor="middle" class="fig-label fig-label-dim">— "I just sat down" —</text>
+          </svg>
+          <figcaption>Sunk back into the couch, shoulders rounded, both legs parallel on the floor. Spine compressed, no waist.</figcaption>
+        </figure>
+
+        <figure class="diagram">
+          <div style="font-family: 'Cinzel Decorative', serif; color: #9ec97a; font-size: 11px; letter-spacing: 0.3em; margin-bottom: 6px; text-align: center;">✓ DO</div>
+          <svg viewBox="0 0 320 340" xmlns="http://www.w3.org/2000/svg">
+            <defs><marker id="arrS2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b81324"/></marker></defs>
+            <line x1="20" y1="305" x2="300" y2="305" class="fig-floor"/>
+            <text x="160" y="20" text-anchor="middle" class="fig-label fig-label-blood">★ FRONT EDGE · TOP LEG CROSSED</text>
+            <!-- couch -->
+            <rect x="155" y="195" width="160" height="55" fill="rgba(168,158,144,0.12)" stroke="#a89e90" stroke-width="1.4" rx="3"/>
+            <rect x="155" y="80" width="18" height="170" fill="rgba(168,158,144,0.18)" stroke="#a89e90" stroke-width="1.4" rx="3"/>
+            <text x="240" y="263" text-anchor="middle" class="fig-label fig-label-dim">couch back (away from you)</text>
+            <!-- crown lift arrow -->
+            <line x1="120" y1="22" x2="120" y2="42" stroke="var(--ember)" stroke-width="1.5" stroke-dasharray="2 2"/>
+            <path d="M 115 22 L 120 12 L 125 22" stroke="var(--ember)" stroke-width="1.5" fill="none"/>
+            <text x="60" y="22" class="fig-label fig-label-dim">crown lifted</text>
+            <!-- HAIR back over far shoulder, forward over near -->
+            <path d="M 100 60 Q 75 88 70 145 Q 70 200 82 230" fill="rgba(50,40,42,0.85)" stroke="rgba(168,158,144,0.5)" stroke-width="1.2"/>
+            <path d="M 100 60 Q 92 60 88 75 Q 78 100 76 145 Q 76 195 86 220 Q 92 230 102 225 L 110 215 Q 110 175 110 135 Q 110 90 105 60 Z" fill="rgba(50,40,42,0.85)" stroke="rgba(168,158,144,0.5)" stroke-width="1.2"/>
+            <!-- HEAD lifted, neck long -->
+            <ellipse cx="120" cy="58" rx="20" ry="26" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2.4"/>
+            <ellipse cx="113" cy="56" rx="2.5" ry="2" fill="var(--ink)"/>
+            <ellipse cx="128" cy="56" rx="2.5" ry="2" fill="var(--ink)"/>
+            <line x1="116" y1="72" x2="125" y2="72" class="fig-body" stroke-width="1.5"/>
+            <!-- LONG NECK -->
+            <path d="M 115 84 L 113 110 L 132 110 L 130 84 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2"/>
+            <!-- TORSO upright, slight twist -->
+            <path d="M 90 116 Q 84 155 96 200 L 168 195 Q 178 155 170 116 Q 152 110 132 110 L 113 110 Q 100 110 90 116 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- HIPS at FRONT EDGE of seat -->
+            <path d="M 95 198 Q 92 225 110 235 L 175 230 Q 188 215 175 198 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- ★ weight on near hip indicator -->
+            <ellipse cx="115" cy="232" rx="14" ry="6" fill="rgba(184,19,36,0.7)" stroke="rgba(184,19,36,1)" stroke-width="2"/>
+            <text x="115" y="237" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">★</text>
+            <!-- FORWARD ARM (viewer-left, near): hand on top knee -->
+            <path d="M 88 122 Q 60 155 55 200 Q 55 230 75 245 L 90 240 Q 88 215 80 195 Q 80 165 90 130 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- top hand on top knee -->
+            <ellipse cx="80" cy="245" rx="10" ry="8" fill="rgba(184,19,36,0.6)" stroke="rgba(184,19,36,1)" stroke-width="1.5"/>
+            <!-- BACK ARM (far): propping on seat behind -->
+            <path d="M 170 120 Q 200 145 215 175 Q 222 195 198 205 L 188 195 Q 195 178 195 162 Q 192 138 178 124 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- back hand propped on seat -->
+            <ellipse cx="208" cy="208" rx="10" ry="4" fill="rgba(220,200,180,0.6)" stroke="var(--ink)" stroke-width="1.5"/>
+            <!-- TOP LEG (crossed over, knee toward camera) - takes diagonal path -->
+            <path d="M 130 232 Q 105 248 75 260 Q 60 268 65 285 L 80 295 Q 85 280 95 270 Q 115 258 138 245 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- top foot -->
+            <ellipse cx="72" cy="298" rx="14" ry="4" fill="rgba(80,80,80,0.55)" stroke="var(--ink)" stroke-width="1.5"/>
+            <!-- BOTTOM LEG: tucked under, foot to floor -->
+            <path d="M 158 232 Q 168 270 165 305 L 188 305 Q 188 270 175 232 Z" fill="rgba(220,200,180,0.45)" stroke="var(--ink)" stroke-width="2.4"/>
+            <ellipse cx="178" cy="312" rx="14" ry="4" fill="rgba(80,80,80,0.55)" stroke="var(--ink)" stroke-width="1.5"/>
+            <!-- annotations -->
+            <path d="M 50 130 Q 65 130 80 140" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.7" fill="none" marker-end="url(#arrS2)"/>
+            <text x="46" y="128" text-anchor="end" class="fig-label fig-label-blood">long neck</text>
+            <path d="M 35 232 L 100 232" stroke="#b81324" stroke-width="2" stroke-dasharray="3 3" opacity="0.85" marker-end="url(#arrS2)"/>
+            <text x="32" y="230" text-anchor="end" class="fig-label fig-label-blood">★ weight on near hip</text>
+            <path d="M 35 270 L 90 270" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.7" marker-end="url(#arrS2)"/>
+            <text x="32" y="268" text-anchor="end" class="fig-label fig-label-blood">top knee TOWARD camera</text>
+            <path d="M 285 200 L 220 200" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.7" marker-end="url(#arrS2)"/>
+            <text x="289" y="198" class="fig-label fig-label-blood">back arm props</text>
+            <text x="160" y="332" text-anchor="middle" class="fig-label fig-label-dim">— side view: camera is on your left —</text>
+          </svg>
+          <figcaption>Perch on the FRONT edge of the seat. Top leg crossed with knee toward the camera. Weight onto the near hip (red). Forward arm on top knee. Back arm props behind. Crown of head pulled up.</figcaption>
+        </figure>
+      </div>
+
+    </div>
+
+    <div class="card">
+      <div class="label">Stance Five</div>
+      <h3>The Selfie Frame</h3>
+
+      <figure class="plate wide">
+        <img src="images/pose-selfie.png" alt="Plate 18 Angles &amp; Vanity — full Selfie Frame chapter by H. Moreau (1892)">
+        <figcaption>Plate 18 — <em>Angles &amp; Vanity</em>. Full chapter on a single page: intro, DO/DON'T (with the double-chin trap clearly diagrammed), and the five numbered steps. The most-used pose in the whole book.</figcaption>
+      </figure>
+
+      <div hidden>__LEGACY_SELFIE_SVG_BELOW__
+        <svg viewBox="0 0 280 380" xmlns="http://www.w3.org/2000/svg">
+            <text x="140" y="20" text-anchor="middle" class="fig-label fig-label-blood">PHONE TOO LOW</text>
+            <!-- eye-level reference -->
+            <line x1="20" y1="170" x2="260" y2="170" stroke="#d4af37" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+            <text x="24" y="166" class="fig-label fig-label-dim">EYE LEVEL</text>
+            <!-- HEAD - large for selfie close-up, chin tucked DOWN into neck -->
+            <ellipse cx="140" cy="135" rx="42" ry="50" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- DOUBLE CHIN visible (chin pulled into neck) -->
+            <path d="M 110 178 Q 140 200 170 178" class="fig-body" fill="none" stroke-width="2"/>
+            <path d="M 115 188 Q 140 205 165 188" stroke="rgba(184,19,36,0.6)" stroke-width="1.5" stroke-dasharray="2 2" fill="none"/>
+            <!-- eyes looking DOWN at phone -->
+            <ellipse cx="124" cy="148" rx="4" ry="2.5" fill="var(--ink)"/>
+            <ellipse cx="156" cy="148" rx="4" ry="2.5" fill="var(--ink)"/>
+            <!-- forehead emphasis (looks bigger from low angle) -->
+            <path d="M 100 110 Q 140 95 180 110" stroke="rgba(184,19,36,0.4)" stroke-width="1.5" stroke-dasharray="2 2" fill="none"/>
+            <text x="216" y="100" class="fig-label fig-label-blood">forehead reads bigger</text>
+            <!-- hair behind both shoulders -->
+            <path d="M 100 130 Q 80 180 80 260" stroke="#a89e90" stroke-width="9" opacity="0.45" fill="none" stroke-linecap="round"/>
+            <path d="M 180 130 Q 200 180 200 260" stroke="#a89e90" stroke-width="9" opacity="0.45" fill="none" stroke-linecap="round"/>
+            <!-- neck -->
+            <path d="M 122 188 L 120 215 L 160 215 L 158 188 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2"/>
+            <!-- shoulders/torso -->
+            <path d="M 90 220 Q 85 260 95 320 L 185 320 Q 195 260 190 220 Q 175 215 158 215 L 122 215 Q 105 215 90 220 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- ARM holding phone DOWN at chest level -->
+            <path d="M 185 230 Q 215 260 220 290 L 205 295 Q 198 270 178 240 Z" fill="rgba(168,158,144,0.28)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- PHONE held BELOW head -->
+            <g transform="translate(220 295) rotate(15)">
+              <rect x="-22" y="-32" width="44" height="64" rx="4" fill="#1a1416" stroke="#b81324" stroke-width="2"/>
+              <rect x="-18" y="-28" width="36" height="48" rx="2" fill="rgba(184,19,36,0.15)"/>
+              <circle cx="0" cy="-22" r="2.5" fill="#b81324"/>
+            </g>
+            <!-- Lens-up arrow showing camera looking UP at face -->
+            <line x1="218" y1="265" x2="160" y2="160" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.7" marker-end="url(#arrSF1)"/>
+            <text x="160" y="155" text-anchor="middle" class="fig-label fig-label-blood">lens looking UP</text>
+            <!-- annotations -->
+            <path d="M 240 200 L 178 195" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.7" marker-end="url(#arrSF1)"/>
+            <text x="244" y="198" class="fig-label fig-label-blood">double-chin angle</text>
+            <text x="140" y="370" text-anchor="middle" class="fig-label fig-label-dim">— guaranteed bad photo —</text>
+          </svg>
+          <figcaption>Phone held at chest. Camera looks UP at face → forehead enlarges, jaw disappears, double-chin angle. Always.</figcaption>
+        </figure>
+
+        <figure class="diagram">
+          <div style="font-family: 'Cinzel Decorative', serif; color: #9ec97a; font-size: 11px; letter-spacing: 0.3em; margin-bottom: 6px; text-align: center;">✓ DO</div>
+          <svg viewBox="0 0 320 380" xmlns="http://www.w3.org/2000/svg">
+            <defs><marker id="arrSF2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b81324"/></marker></defs>
+            <text x="160" y="18" text-anchor="middle" class="fig-label fig-label-blood">★ PHONE ABOVE EYE · TILT DOWN</text>
+            <!-- eye-level reference -->
+            <line x1="20" y1="200" x2="300" y2="200" stroke="#d4af37" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+            <text x="24" y="196" class="fig-label fig-label-dim">EYE LEVEL — phone above this line</text>
+            <!-- PHONE at top, tilted -->
+            <g transform="translate(225 65) rotate(-22)">
+              <rect x="-26" y="-42" width="52" height="84" rx="5" fill="#1a1416" stroke="#9ec97a" stroke-width="2.5"/>
+              <rect x="-22" y="-37" width="44" height="65" rx="2" fill="rgba(158,201,122,0.1)"/>
+              <circle cx="0" cy="-26" r="3" fill="#9ec97a"/>
+              <text x="0" y="-50" text-anchor="middle" class="fig-label fig-label-blood">★ ABOVE HEAD</text>
+            </g>
+            <!-- tilt arc -->
+            <path d="M 220 30 Q 245 45 258 70" fill="none" stroke="#b81324" stroke-width="1.4" stroke-dasharray="2 2" opacity="0.7"/>
+            <text x="265" y="40" class="fig-label fig-label-blood">tilt 10-15° ↓</text>
+            <!-- ARM extending UP and OUT to phone -->
+            <path d="M 175 250 Q 200 165 222 100 L 230 95 Q 218 130 195 200 Q 188 230 185 252 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- hand around phone -->
+            <ellipse cx="225" cy="100" rx="11" ry="13" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2"/>
+            <!-- HAIR forward over near shoulder -->
+            <path d="M 95 175 Q 65 220 55 280 Q 55 325 75 360 L 115 360 Q 110 320 110 280 Q 110 220 105 175 Q 100 170 95 175 Z" fill="rgba(50,40,42,0.85)" stroke="rgba(168,158,144,0.5)" stroke-width="1.2"/>
+            <!-- HEAD - chin pushed forward AND down -->
+            <ellipse cx="135" cy="220" rx="38" ry="46" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2.4" transform="rotate(8 135 220)"/>
+            <!-- jaw line (defined, no double-chin) -->
+            <path d="M 110 258 Q 138 268 168 258" class="fig-body" fill="none" stroke-width="2"/>
+            <!-- Eyes - looking UP at phone -->
+            <ellipse cx="125" cy="216" rx="4" ry="3" fill="var(--ink)"/>
+            <ellipse cx="148" cy="214" rx="4" ry="3" fill="var(--ink)"/>
+            <!-- gaze line up to phone -->
+            <line x1="138" y1="212" x2="220" y2="105" class="fig-axis" stroke="#d4af37"/>
+            <!-- chin push arrow (forward) -->
+            <path d="M 60 258 Q 90 262 108 262" stroke="#b81324" stroke-width="2" stroke-dasharray="3 3" opacity="0.85" marker-end="url(#arrSF2)"/>
+            <text x="56" y="256" text-anchor="end" class="fig-label fig-label-blood">push chin forward</text>
+            <!-- chin dip arrow -->
+            <path d="M 175 270 Q 168 290 158 305" stroke="#b81324" stroke-width="2" stroke-dasharray="3 3" opacity="0.85" fill="none" marker-end="url(#arrSF2)"/>
+            <text x="195" y="304" class="fig-label fig-label-blood">then dip 10°</text>
+            <!-- neck -->
+            <path d="M 128 268 L 124 295 L 152 295 L 148 268 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2"/>
+            <!-- shoulders/torso -->
+            <path d="M 80 305 Q 75 340 85 380 L 200 380 Q 210 340 200 305 Q 180 298 152 295 L 124 295 Q 95 298 80 305 Z" fill="rgba(220,200,180,0.55)" stroke="var(--ink)" stroke-width="2.4"/>
+            <!-- annotations -->
+            <path d="M 30 350 L 75 340" stroke="#b81324" stroke-width="2" stroke-dasharray="3 3" opacity="0.85" marker-end="url(#arrSF2)"/>
+            <text x="26" y="348" text-anchor="end" class="fig-label fig-label-blood">hair forward</text>
+            <path d="M 295 165 L 215 130" stroke="#b81324" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.7" marker-end="url(#arrSF2)"/>
+            <text x="299" y="163" class="fig-label fig-label-blood">arm FULLY extended</text>
+          </svg>
+          <figcaption>Phone above the top of your head, tilted 10-15° down. Chin pushed forward, then dipped 10° (defines jaw, opens eyes). Eyes up to lens. Hair pulled forward over near shoulder. Arm fully extended away from face.</figcaption>
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="hands">
+    <h2><span class="num">III.</span>What To Do With Your Hands</h2>
+
+    <figure class="plate wide">
+      <img src="images/pose-hands.png" alt="Plate 19 Gestures &amp; Repose — full Hands chapter by H. Moreau (1892)">
+      <figcaption>Plate 19 — <em>Gestures &amp; Graces</em>. Six placements that always work: in the hair, on a hip (with elbow back to make the negative-space triangle), holding something, thumb out of a pocket, on a lapel, knuckles to the jaw. Plus the Always-Works List.</figcaption>
+    </figure>
+
+    <h3>The Never List</h3>
+    <ul class="bare">
+      <li>Both arms straight down at your sides. Always.</li>
+      <li>Hands clasped in front of you (the "wedding-program-holder").</li>
+      <li>The double peace sign. (You're better than this.)</li>
+      <li>Thumbs up. (You're better than this too.)</li>
+      <li>Hand on hip with elbow pinned to your side — push the elbow <em>back</em>, away from your body, to make the triangle.</li>
+    </ul>
+  </section>
+
+  <section id="triangles">
+    <h2><span class="num">IV.</span>The Triangle Rule</h2>
+    <p class="lede">Wherever your body forms a straight line or a parallel pair of lines, find a way to bend it into a triangle. The eye reads triangles as dynamic and alive; parallel lines read as static. This is the single principle behind every "wow, you photograph well" pose.</p>
+
+    <blockquote class="spell">Five vertices, five voids. Triangle equals alive.</blockquote>
+
+    <figure class="plate">
+      <img src="images/pose-triangles.png" alt="Fig. XV Triangulus — the Triangle Rule plate by H. Moreau (1892)">
+      <figcaption>Fig. XV <em>Triangulus</em> · Plate 17 — <em>Vertices &amp; Voids</em>. Five triangles drawn over a single posed figure: (1) hand-on-hip with elbow back, (2) bent arm to jaw, (3) bent-knee triangle, (4) the diagonal from raised hand to dropped hand, (5) gap at the crossed legs.</figcaption>
+    </figure>
+
+    <h3>Why It Works on You Specifically</h3>
+    <p>At 5'10" with a thin frame, your body has long straight lines by default. Long lines + symmetry reads as soldier-at-attention. Long lines + triangles reads as <em>editorial</em>. Same body, two completely different photos.</p>
+
+    <h3>The Five Triangles to Always Find</h3>
+    <ul class="bare">
+      <li><strong>1. Hand-on-hip triangle.</strong> Elbow pushed BACK away from your body — never pinned to your side. Creates a triangle of negative space between your forearm, upper arm, and torso → instant waistline.</li>
+      <li><strong>2. Bent-arm-to-jaw triangle.</strong> Knuckles to jaw, elbow out wide. Forearm + upper arm + face form the triangle.</li>
+      <li><strong>3. Crossed-leg triangle.</strong> Sitting with one leg crossed, the gap between your calves forms a triangle. This is why the Sit-and-Drape works.</li>
+      <li><strong>4. Asymmetric arm triangle.</strong> One arm up (in hair), one arm down (on hip). The diagonal between your two hands cuts a triangle through your body's silhouette.</li>
+      <li><strong>5. Bent-knee triangle.</strong> Standing or leaning, ONE knee bent, foot still on the ground. The bent leg forms a triangle with the floor.</li>
+    </ul>
+
+    <h3>The Test</h3>
+    <p>Before the shutter clicks, look down at yourself: how many triangles can you count in your pose? If the answer is zero, fix one thing — bend an elbow, cross an ankle, push a hip out — and look again. The goal is at least <em>two</em>. Three is editorial. Four is magazine cover.</p>
+  </section>
+
+  <section id="face">
+    <h2><span class="num">V.</span>The Face Game</h2>
+    <p>Three small adjustments. They're the difference between "nice photo" and "what filter is this."</p>
+
+    <div class="card">
+      <h3>1. The Chin (push and dip)</h3>
+      <p>Push your chin <em>forward</em> away from your neck — like a turtle, but slower. Then tilt it <em>down</em> about ten degrees. This is uncomfortable. It feels stupid. It also defines your jawline, eliminates any hint of a double chin (you don't have one — it's an angle thing, not a you thing), and makes your eyes look bigger by comparison.</p>
+      <p>Do this every single time a camera goes up. Every single time.</p>
+    </div>
+
+    <div class="card">
+      <h3>2. The Squinch (not the squint)</h3>
+      <p>A full squint looks like you're confused. A <em>squinch</em> — only the lower eyelid coming up about a quarter inch — is what every magazine cover model is doing. It says <em>I see you.</em> It kills the deer-in-headlights look stone dead.</p>
+      <p>Practice in a mirror. Tense only the lower lid. The upper one stays where it is. It feels like nothing is happening. It is doing everything.</p>
+    </div>
+
+    <div class="card">
+      <h3>3. The Tongue Trick</h3>
+      <p>Right before the shot: press the tip of your tongue against the roof of your mouth, just behind your front teeth. It tightens your jaw and the underside of your chin invisibly. Sounds insane. Works every time.</p>
+    </div>
+
+    <h3>The Smile</h3>
+    <p>If you're going to smile — smile <em>after</em> a small breath out. Inhale, exhale a quarter-breath, then smile. It's a slower, softer expression than the camera-on-three smile, and it shows in your eyes (which is where smiles actually live). For the witchy/moody read, skip the smile entirely — closed mouth, slight upturn at one corner only. Asymmetry photographs as mysterious.</p>
+  </section>
+
+  <section id="angles">
+    <h2><span class="num">VI.</span>Camera Angle Cheat Sheet</h2>
+    <p>Where the camera lives matters more than where you do. Here's the rule by shot type:</p>
+
+    <div class="compare">
+      <div class="dont">
+        <div class="label-row">Camera Below Eye Level</div>
+        <p><strong>Use for:</strong> Full-body shots. Fashion. Power shots. When you want to look statuesque.</p>
+        <p><strong>Why:</strong> Lengthens the legs, makes you look even taller, gives the photo authority. Works because you already have height — leaning into it amplifies the effect.</p>
+      </div>
+      <div class="do">
+        <div class="label-row">Camera Above Eye Level</div>
+        <p><strong>Use for:</strong> Selfies. Close-ups. Anything from the chest up. Always, always for selfies.</p>
+        <p><strong>Why:</strong> Defines the jaw, opens the eyes, makes the cheekbones do work. The phone goes up; your chin goes down to meet it.</p>
+      </div>
+    </div>
+
+    <div class="diagram-row">
+      <figure class="diagram">
+        <svg viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg">
+          <line x1="20" y1="250" x2="180" y2="250" class="fig-floor"/>
+          <!-- subject -->
+          <ellipse cx="100" cy="50" rx="14" ry="17" class="fig-body"/>
+          <path d="M 90 60 Q 78 95 82 165 Q 86 215 95 250" stroke="#a89e90" stroke-width="6" opacity="0.6" fill="none" stroke-linecap="round"/>
+          <line x1="100" y1="67" x2="100" y2="180" class="fig-body"/>
+          <line x1="82" y1="90" x2="118" y2="90" class="fig-body"/>
+          <path d="M 82 90 Q 70 130 78 175" class="fig-body" fill="none"/>
+          <path d="M 118 90 Q 132 125 122 170" class="fig-body" fill="none"/>
+          <line x1="95" y1="180" x2="88" y2="248" class="fig-body"/>
+          <line x1="105" y1="180" x2="112" y2="248" class="fig-body"/>
+          <!-- camera below, pointing up -->
+          <g transform="translate(150 230)">
+            <rect x="-12" y="-7" width="24" height="14" rx="2" class="fig-camera"/>
+            <circle cx="0" cy="0" r="4" fill="var(--bg)" stroke="var(--ember)" stroke-width="1"/>
+          </g>
+          <path d="M 138 225 Q 120 160 105 70" stroke="#b81324" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.7" fill="none" marker-end="url(#arrA)"/>
+          <text x="100" y="20" text-anchor="middle" class="fig-label fig-label-blood">CAMERA BELOW</text>
+          <text x="100" y="270" text-anchor="middle" class="fig-label fig-label-dim">full body · power shots</text>
+        </svg>
+        <figcaption>Lengthens legs. Adds authority. Use when standing tall is the point.</figcaption>
+      </figure>
+
+      <figure class="diagram">
+        <svg viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg">
+          <line x1="20" y1="250" x2="180" y2="250" class="fig-floor"/>
+          <ellipse cx="100" cy="80" rx="16" ry="20" class="fig-body"/>
+          <path d="M 88 92 Q 76 135 82 200" stroke="#a89e90" stroke-width="6" opacity="0.6" fill="none" stroke-linecap="round"/>
+          <line x1="100" y1="100" x2="100" y2="200" class="fig-body"/>
+          <line x1="80" y1="120" x2="120" y2="120" class="fig-body"/>
+          <path d="M 80 120 Q 65 155 75 195" class="fig-body" fill="none"/>
+          <path d="M 120 120 Q 138 155 130 195" class="fig-body" fill="none"/>
+          <line x1="94" y1="200" x2="86" y2="248" class="fig-body"/>
+          <line x1="106" y1="200" x2="116" y2="248" class="fig-body"/>
+          <!-- camera at eye level -->
+          <g transform="translate(155 80)">
+            <rect x="-12" y="-7" width="24" height="14" rx="2" class="fig-camera"/>
+            <circle cx="0" cy="0" r="4" fill="var(--bg)" stroke="var(--ember)" stroke-width="1"/>
+          </g>
+          <line x1="143" y1="80" x2="120" y2="80" stroke="#b81324" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.7" marker-end="url(#arrA)"/>
+          <text x="100" y="22" text-anchor="middle" class="fig-label fig-label-blood">CAMERA AT EYE</text>
+          <text x="100" y="270" text-anchor="middle" class="fig-label fig-label-dim">portrait · medium shots</text>
+        </svg>
+        <figcaption>Neutral. Honest. Use for connection — the "I see you" portrait.</figcaption>
+      </figure>
+
+      <figure class="diagram">
+        <svg viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg">
+          <line x1="20" y1="250" x2="180" y2="250" class="fig-floor"/>
+          <ellipse cx="100" cy="115" rx="18" ry="22" class="fig-body"/>
+          <!-- chin pushed forward, looking up at camera -->
+          <path d="M 88 145 Q 105 158 122 145" class="fig-body" fill="none" stroke-width="1.6"/>
+          <ellipse cx="92" cy="112" rx="3" ry="2" fill="var(--ink)"/>
+          <ellipse cx="110" cy="110" rx="3" ry="2" fill="var(--ink)"/>
+          <path d="M 84 130 Q 70 175 78 220" stroke="#a89e90" stroke-width="6" opacity="0.6" fill="none" stroke-linecap="round"/>
+          <line x1="100" y1="138" x2="100" y2="210" class="fig-body"/>
+          <line x1="80" y1="155" x2="120" y2="155" class="fig-body"/>
+          <line x1="94" y1="210" x2="88" y2="248" class="fig-body"/>
+          <line x1="106" y1="210" x2="116" y2="248" class="fig-body"/>
+          <!-- camera above, pointing down -->
+          <g transform="translate(140 38) rotate(20)">
+            <rect x="-14" y="-8" width="28" height="16" rx="2" class="fig-camera"/>
+            <circle cx="0" cy="0" r="5" fill="var(--bg)" stroke="var(--ember)" stroke-width="1"/>
+          </g>
+          <path d="M 130 50 Q 115 80 105 110" stroke="#b81324" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.7" fill="none" marker-end="url(#arrA)"/>
+          <text x="100" y="22" text-anchor="middle" class="fig-label fig-label-blood">★ CAMERA ABOVE</text>
+          <text x="100" y="270" text-anchor="middle" class="fig-label fig-label-dim">SELFIES · close-ups</text>
+        </svg>
+        <figcaption>Defines jaw. Opens eyes. Cheekbones do work. Always for selfies.</figcaption>
+      </figure>
+    </div>
+
+    <h3>The 3/4 Rule</h3>
+    <p>Three-quarter angle (your body turned 30–45° from the lens, face turned back) is more flattering than full-front <em>or</em> full-side, ninety-five percent of the time. When in doubt: three-quarter.</p>
+
+    <h3>Distance</h3>
+    <ul class="bare">
+      <li><strong>Phone selfie:</strong> arm fully extended. The closer the lens, the more it distorts your features. Get the phone away from your face.</li>
+      <li><strong>Friend takes it (close-up):</strong> 4–6 feet, phone above eye line, slight downward tilt.</li>
+      <li><strong>Friend takes it (full body):</strong> 8–12 feet back, phone <em>at your waist height or lower</em>, lens tilted up toward you. Makes you legendary tall.</li>
+    </ul>
+
+    <h3>The Light Rule</h3>
+    <p>Light comes from <em>in front of you</em> or from a 45° front-side. Never from behind unless you specifically want a silhouette. Window light at golden hour is the most forgiving light on earth. Overhead noon sun is the cruelest. If you can choose where to stand, choose the side of the room with the window.</p>
+  </section>
+
+  <section id="witchy">
+    <h2><span class="num">VII.</span>The Witchy Mood Shot</h2>
+    <p class="lede">You like the goth/witchy aesthetic. Good — it's a forgiving look, and it suits the long frame and dark hair beautifully. Here's how to build it on purpose, not by accident.</p>
+
+    <div class="card">
+      <h3>The Witchy Recipe</h3>
+
+      <figure class="diagram">
+        <svg viewBox="0 0 400 340" xmlns="http://www.w3.org/2000/svg">
+          <text x="200" y="20" text-anchor="middle" class="fig-label fig-label-dim">overhead view — light, you, camera</text>
+
+          <!-- subject from above: head circle + shoulders + hint of long hair -->
+          <g transform="translate(200 175)">
+            <!-- shoulders/torso indicator (oval, slightly turned) -->
+            <ellipse cx="0" cy="14" rx="38" ry="14" class="fig-body" fill="rgba(168,158,144,0.1)" transform="rotate(-15)"/>
+            <!-- head from above -->
+            <ellipse cx="0" cy="0" rx="22" ry="26" class="fig-body" fill="rgba(168,158,144,0.18)"/>
+            <!-- nose direction indicator (which way is she facing) -->
+            <path d="M 0 -20 L -3 -28 L 3 -28 Z" fill="var(--ink)" stroke="var(--ink)"/>
+            <text x="0" y="-32" text-anchor="middle" class="fig-label fig-label-dim">YOU</text>
+          </g>
+
+          <!-- LIGHT source (window or lamp) at upper right, 45° front-side -->
+          <g transform="translate(310 75)">
+            <rect x="-22" y="-18" width="44" height="36" fill="rgba(212,175,55,0.2)" stroke="var(--ember)" stroke-width="1.5"/>
+            <line x1="-22" y1="0" x2="22" y2="0" stroke="var(--ember)" stroke-width="0.8"/>
+            <line x1="0" y1="-18" x2="0" y2="18" stroke="var(--ember)" stroke-width="0.8"/>
+            <text x="0" y="-26" text-anchor="middle" class="fig-label fig-label-dim">★ ONE light source</text>
+            <text x="0" y="36" text-anchor="middle" class="fig-label fig-label-dim">window · candle · lamp</text>
+          </g>
+
+          <!-- light rays from window to subject (45°) -->
+          <line x1="290" y1="90" x2="225" y2="155" stroke="var(--ember)" stroke-width="1" stroke-dasharray="4 3" opacity="0.7"/>
+          <line x1="295" y1="105" x2="230" y2="170" stroke="var(--ember)" stroke-width="1" stroke-dasharray="4 3" opacity="0.7"/>
+          <line x1="300" y1="120" x2="235" y2="185" stroke="var(--ember)" stroke-width="1" stroke-dasharray="4 3" opacity="0.7"/>
+          <line x1="305" y1="135" x2="240" y2="200" stroke="var(--ember)" stroke-width="1" stroke-dasharray="4 3" opacity="0.7"/>
+
+          <!-- shadow side: shaded triangle on the far side of subject from light -->
+          <path d="M 178 180 L 100 250 L 110 175 Z" fill="rgba(20,9,12,0.6)" stroke="rgba(184,19,36,0.3)" stroke-width="1" stroke-dasharray="2 3"/>
+          <text x="115" y="225" class="fig-label fig-label-blood">shadow side</text>
+          <text x="115" y="240" class="fig-label fig-label-dim">("your darker eye")</text>
+
+          <!-- camera in front of subject (below in overhead view = in front in real life) -->
+          <g transform="translate(200 295)">
+            <rect x="-18" y="-10" width="36" height="20" rx="3" class="fig-camera"/>
+            <circle cx="0" cy="0" r="6" fill="var(--bg)" stroke="var(--ember)" stroke-width="1.2"/>
+            <text x="0" y="22" text-anchor="middle" class="fig-label fig-label-dim">camera — chest level, slight upward tilt</text>
+          </g>
+
+          <!-- camera-to-subject sight line -->
+          <line x1="200" y1="285" x2="200" y2="200" class="fig-axis"/>
+
+          <!-- 45° angle indicator at subject -->
+          <path d="M 200 210 A 32 32 0 0 0 230 195" stroke="#b81324" stroke-width="1.2" fill="none" opacity="0.7"/>
+          <text x="240" y="218" class="fig-label fig-label-blood">~45°</text>
+
+          <!-- key callouts -->
+          <text x="40" y="60" class="fig-label fig-label-blood">RULE</text>
+          <text x="40" y="76" class="fig-label-dim" font-size="11">Single source.</text>
+          <text x="40" y="92" class="fig-label-dim" font-size="11">Hard shadow.</text>
+          <text x="40" y="108" class="fig-label-dim" font-size="11">Side-front, never</text>
+          <text x="40" y="124" class="fig-label-dim" font-size="11">straight-on flash.</text>
+        </svg>
+        <figcaption>The Witchy Lighting Setup (overhead) — a SINGLE light source at 45° to your front-side. Camera straight in front, slight upward tilt. The shadow side of your face does the moody work.</figcaption>
+      </figure>
+
+      <ol class="steps">
+        <li><strong>Light:</strong> Single source, low and to the side. A candle, a lamp on the floor, the last hour of daylight through a single window. Hard shadows are your friend.</li>
+        <li><strong>Angle:</strong> Camera at chest level, slight upward tilt. Adds drama, doesn't flatten.</li>
+        <li><strong>Body:</strong> Slight forward lean of the upper body, chin down further than usual (like 20°), eyes up to the lens. This is "looking through your eyebrows" — it photographs as power.</li>
+        <li><strong>Hair:</strong> Forward, falling over one side of your face. Use it as a curtain.</li>
+        <li><strong>Hands:</strong> One up to the throat or jawline (knuckles, not palm). Other holding something — candle, glass, book, dried flowers, a tarot card.</li>
+        <li><strong>Mouth:</strong> Closed, neutral, or barely-there asymmetric half-smile. Never teeth.</li>
+      </ol>
+    </div>
+
+    <h3>Color Palette That Works for You</h3>
+    <p>Your reds were a great call. Deep blood red, oxblood, wine, near-black burgundy — all of them sit gorgeously against pale skin and dark hair. Pair with: black, cream, antique gold, deep emerald, charcoal grey. Avoid: anything pastel, anything with too much warm orange, electric blues. They'll fight your palette.</p>
+
+    <h3>Settings That Photograph as Witchy</h3>
+    <ul class="bare">
+      <li>Old wood. Antique furniture. Carved chairs.</li>
+      <li>Velvet, silk, lace. Texture above all.</li>
+      <li>Candles in groups of three or more (one candle reads as romantic; many reads as ritual).</li>
+      <li>Books, especially leather-bound or stacked unevenly.</li>
+      <li>Dried flowers, dark florals, anything with a dried/preserved quality. Skip fresh bright bouquets — they fight the mood.</li>
+      <li>Mirrors. Especially old, tarnished, or hand-held.</li>
+      <li>Stone walls, brick, weathered wood. Avoid sterile modern white walls — they're the enemy of mood.</li>
+    </ul>
+  </section>
+
+  <section id="mistakes">
+    <h2><span class="num">VIII.</span>The Five Mistakes Tall Girls Make</h2>
+    <p>Specific to your frame. Stop doing these and your photos jump a full grade.</p>
+
+    <div class="compare">
+      <div class="dont">
+        <div class="label-row">Mistake I — The Hunch</div>
+        <p>Rounding your shoulders forward to "match" shorter people in group photos. It compresses your torso, doubles your chin, kills your line.</p>
+      </div>
+      <div class="do">
+        <div class="label-row">Instead</div>
+        <p>Stand at full height, slightly behind the group, OR sit on a stool/step so you're closer to eye level without compressing.</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div class="dont">
+        <div class="label-row">Mistake II — The Wide Stance</div>
+        <p>Feet planted shoulder-width apart, weight evenly on both. Reads as "soldier at attention." Every long line in your body cancels out.</p>
+      </div>
+      <div class="do">
+        <div class="label-row">Instead</div>
+        <p>Cross one ankle in front of the other, weight on the back foot. Always.</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div class="dont">
+        <div class="label-row">Mistake III — Phone Below Face</div>
+        <p>Holding the selfie phone at chest level. This is a guaranteed bad photo. Always.</p>
+      </div>
+      <div class="do">
+        <div class="label-row">Instead</div>
+        <p>Phone above the top of your head, tilted down 10–15°. Chin pushed forward and slightly down to meet it.</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div class="dont">
+        <div class="label-row">Mistake IV — Hair Behind the Shoulders</div>
+        <p>Pushing all your hair to your back. Removes a whole tool from your kit and exposes your shoulders to read wider than they are.</p>
+      </div>
+      <div class="do">
+        <div class="label-row">Instead</div>
+        <p>Pull at least one side forward, over the shoulder closer to the camera. Let it fall against the collarbone.</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div class="dont">
+        <div class="label-row">Mistake V — Static Symmetry</div>
+        <p>Both arms doing the same thing. Both legs doing the same thing. Hips squared. Asymmetry is what photographs as <em>alive.</em></p>
+      </div>
+      <div class="do">
+        <div class="label-row">Instead</div>
+        <p>One hand high, one hand low. One knee bent, one knee straight. Hips off-axis from shoulders. Build the photo out of contrasts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cheatcard">
+    <h2><span class="num">IX.</span>The 30-Second Cheat Card</h2>
+    <p>When the phone comes out and your brain goes blank — this is the whole grimoire compressed to one card. Screenshot it. Keep it.</p>
+
+    <div class="cheat">
+      <h3>⌁ The Spell ⌁</h3>
+      <ol>
+        <li><strong>Turn 30°.</strong> Never face the camera square.</li>
+        <li><strong>Weight on the back foot.</strong> Front ankle crossed in front.</li>
+        <li><strong>One hand busy.</strong> Hair, hip, pocket-thumb, jaw — pick one.</li>
+        <li><strong>Hair forward</strong> over the shoulder closest to the lens.</li>
+        <li><strong>Chin out, then down.</strong> Tongue to roof of mouth.</li>
+        <li><strong>Squinch the lower lids.</strong> Don't squint. Squinch.</li>
+        <li><strong>Phone above eye level</strong> for selfies, always.</li>
+        <li><strong>Breathe out, then smile.</strong> Or don't smile — half-smile, one corner.</li>
+      </ol>
+      <p class="footer-note">— close the book, take the shot —</p>
+    </div>
+  </section>
+
+  <section id="analyze">
+    <h2><span class="num">X.</span>Try a Photo</h2>
+    <p class="lede">Drop in any photo of yourself and I'll tell you what's working and what one small change would make the biggest difference. The whole grimoire, applied to a real frame.</p>
+    <p class="privacy-note">Your photo is sent securely to Claude's vision API for analysis, then forgotten. Not stored, not seen by anyone else, not used for training.</p>
+
+    <div class="upload-zone" id="pg-upload-zone">
+      <input type="file" id="pg-photo-input" accept="image/*" hidden>
+      <label for="pg-photo-input" class="upload-label">
+        <span class="upload-icon">⌁</span>
+        <span class="upload-text">Choose a Photo</span>
+        <span class="upload-hint">or drop one here</span>
+      </label>
+    </div>
+
+    <div id="pg-preview" hidden>
+      <img id="pg-preview-img" alt="Your photo">
+      <div>
+        <button id="pg-analyze-btn" class="pg-btn">Analyze with Winston</button>
+        <button id="pg-reset-btn" class="pg-btn secondary">Different photo</button>
+      </div>
+    </div>
+
+    <div id="pg-loading" hidden>
+      <div class="pg-spinner"></div>
+      <p class="pg-loading-text">Winston is studying the photo...</p>
+    </div>
+
+    <div id="pg-analysis-result" hidden>
+      <div id="pg-analysis-content"></div>
+      <div style="text-align:center">
+        <button id="pg-reset-btn-2" class="pg-btn">Analyze another</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+  (function() {
+    // Backend endpoint — patched in after Apps Script deployment
+    const APPS_SCRIPT_URL = "__APPS_SCRIPT_URL__";
+
+    const photoInput = document.getElementById("pg-photo-input");
+    const uploadZone = document.getElementById("pg-upload-zone");
+    const previewDiv = document.getElementById("pg-preview");
+    const previewImg = document.getElementById("pg-preview-img");
+    const analyzeBtn = document.getElementById("pg-analyze-btn");
+    const resetBtn = document.getElementById("pg-reset-btn");
+    const resetBtn2 = document.getElementById("pg-reset-btn-2");
+    const loadingDiv = document.getElementById("pg-loading");
+    const resultDiv = document.getElementById("pg-analysis-result");
+    const resultContent = document.getElementById("pg-analysis-content");
+
+    let imageBase64 = null;
+
+    photoInput.addEventListener("change", handleFile);
+    uploadZone.addEventListener("click", () => photoInput.click());
+    uploadZone.addEventListener("dragover", e => { e.preventDefault(); uploadZone.classList.add("dragging"); });
+    uploadZone.addEventListener("dragleave", () => uploadZone.classList.remove("dragging"));
+    uploadZone.addEventListener("drop", e => {
+      e.preventDefault();
+      uploadZone.classList.remove("dragging");
+      if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+        photoInput.files = e.dataTransfer.files;
+        handleFile();
+      }
+    });
+
+    function handleFile() {
+      const file = photoInput.files[0];
+      if (!file) return;
+      if (!file.type.startsWith("image/")) {
+        alert("Please choose an image file.");
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = new Image();
+        img.onload = function() {
+          // resize to max 1280px on longest side, JPEG-compress
+          const maxDim = 1280;
+          let w = img.width, h = img.height;
+          if (w > maxDim || h > maxDim) {
+            if (w > h) { h = Math.round(h * maxDim / w); w = maxDim; }
+            else { w = Math.round(w * maxDim / h); h = maxDim; }
+          }
+          const canvas = document.createElement("canvas");
+          canvas.width = w; canvas.height = h;
+          canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+          imageBase64 = canvas.toDataURL("image/jpeg", 0.85);
+          previewImg.src = imageBase64;
+          uploadZone.hidden = true;
+          previewDiv.hidden = false;
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    analyzeBtn.addEventListener("click", async () => {
+      if (!imageBase64) return;
+      if (APPS_SCRIPT_URL.indexOf("__") === 0) {
+        resultContent.innerHTML = '<p style="color:#d96275">Backend not yet configured. Once Kevin deploys the Apps Script and patches the URL, this will work.</p>';
+        previewDiv.hidden = true;
+        resultDiv.hidden = false;
+        return;
+      }
+      previewDiv.hidden = true;
+      loadingDiv.hidden = false;
+
+      try {
+        const response = await fetch(APPS_SCRIPT_URL, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ image: imageBase64, mediaType: "image/jpeg" })
+        });
+        const data = await response.json();
+        if (data.error) {
+          resultContent.innerHTML = '<p style="color:#d96275">Error: ' + escapeHtml(data.error) + '</p>';
+        } else {
+          resultContent.innerHTML = renderAnalysis(data.analysis || "");
+        }
+      } catch (err) {
+        resultContent.innerHTML = '<p style="color:#d96275">Network error: ' + escapeHtml(err.message) + '</p>';
+      } finally {
+        loadingDiv.hidden = true;
+        resultDiv.hidden = false;
+      }
+    });
+
+    function renderAnalysis(text) {
+      // Extract verdict line if present
+      let verdictLine = "";
+      const verdictMatch = text.match(/\*\*Verdict:?\*\*\s*([^\n]+)/i);
+      if (verdictMatch) {
+        verdictLine = '<div class="verdict-line">' + escapeHtml(verdictMatch[1].trim()) + '</div>';
+        text = text.replace(verdictMatch[0], "").trim();
+      }
+      // Convert **bold** to <strong>, double-newlines to paragraph breaks
+      const html = escapeHtml(text)
+        .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+        .split(/\n\n+/)
+        .map(p => "<p>" + p.replace(/\n/g, "<br>") + "</p>")
+        .join("");
+      return verdictLine + html;
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function reset() {
+      resultDiv.hidden = true;
+      previewDiv.hidden = true;
+      loadingDiv.hidden = true;
+      uploadZone.hidden = false;
+      photoInput.value = "";
+      imageBase64 = null;
+    }
+    resetBtn.addEventListener("click", reset);
+    resetBtn2.addEventListener("click", reset);
+  })();
+  </script>
+
+  <footer>
+    <p>This grimoire was assembled by Winston, with love and unsolicited posing opinions, for Amanda Harris.</p>
+    <p>If a stance doesn't feel right, ignore it. If a stance does feel right, use it relentlessly until it's boring, then steal a new one.</p>
+    <div class="signoff">— end of book —</div>
+  </footer>
+
+</div>
+</body>
+</html>
